@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>_1sharp</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VolunteerPlatform\Domain\Domain.ValueObjects\Domain.ValueObjects.csproj" />
+    <ProjectReference Include="..\VolunteerPlatform\Domain\Domain.VolunteerPlatform\Domain.VolunteerPlatform.csproj" />
+  </ItemGroup>
+
+</Project>
