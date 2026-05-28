@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/VolunteerPlatform/" />
+  <Folder Name="/VolunteerPlatform/Domain/">
+    <Project Path="VolunteerPlatform/Domain/Domain.ValueObjects/Domain.ValueObjects.csproj" />
+    <Project Path="VolunteerPlatform/Domain/Domain.VolunteerPlatform/Domain.VolunteerPlatform.csproj" />
+  </Folder>
+  <Project Path="1sharp/1sharp.csproj" />
+</Solution>
